@@ -1,0 +1,1 @@
+This code downloads papers from pubmed, bioriv, and chemriv. It identifies potentially causal triples from the articles, creates a knowledge graph from  the triples, visualizes the knowledge graph and then uses category theory to analyze the results.
